@@ -1,12 +1,31 @@
 detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_type,old_value,new_value,importance,source,needs_review
-2026-11-27,trial,NCT07962149,,University of Minnesota,new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-27T224744Z),False
-2026-11-27,trial,NCT07963462,,Beijing Joekai Biotechnology LLC,new_trial,,Phase 2,High,ClinicalTrials.gov API v2 (snapshot 2026-11-27T224744Z),True
-2026-11-27,trial,NCT03234686,Deferiprone,Florey Trials,sponsor_change,Neuroscience Trials Australia,Florey Trials,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-27T224744Z),True
-2026-11-27,trial,NCT05511363,KarXT,"Karuna Therapeutics, Inc., a Bristol Myers Squibb company",primary_completion_date_change,2026-10-05,2027-11-19,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-27T224744Z),False
-2026-11-27,trial,NCT05511363,KarXT,"Karuna Therapeutics, Inc., a Bristol Myers Squibb company",completion_date_change,2026-10-05,2027-12-23,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-27T224744Z),False
-2026-11-27,trial,NCT05980949,KarXT,"Karuna Therapeutics, Inc., a Bristol Myers Squibb company",primary_completion_date_change,2027-09-07,2029-04-29,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-27T224744Z),False
-2026-11-27,trial,NCT05980949,KarXT,"Karuna Therapeutics, Inc., a Bristol Myers Squibb company",completion_date_change,2027-09-07,2029-05-29,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-27T224744Z),False
-2026-11-27,trial,NCT06126224,KarXT,"Karuna Therapeutics, Inc., a Bristol Myers Squibb company",primary_completion_date_change,2026-12-09,2027-11-19,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-27T224744Z),False
-2026-11-27,trial,NCT06126224,KarXT,"Karuna Therapeutics, Inc., a Bristol Myers Squibb company",completion_date_change,2026-12-09,2027-11-19,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-27T224744Z),False
-2026-11-27,trial,NCT06585787,KarXT,"Karuna Therapeutics, Inc., a Bristol Myers Squibb company",primary_completion_date_change,2026-11-24,2027-11-19,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-27T224744Z),False
-2026-11-27,trial,NCT06585787,KarXT,"Karuna Therapeutics, Inc., a Bristol Myers Squibb company",completion_date_change,2026-12-22,2027-11-19,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-27T224744Z),False
+2026-12-01,trial,NCT04095962,,Universidade do Porto,status_change,Unknown,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT04095962,,Universidade do Porto,enrollment_change,110,122,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT04095962,,Universidade do Porto,primary_completion_date_change,2021-08,2021-08-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT04095962,,Universidade do Porto,completion_date_change,2022-03,2022-03-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT05058040,Sodium Oligomannate,"Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",status_change,Active,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT05181475,Sodium Oligomannate,"Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",status_change,Active,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT05586750,Atorvastatin,Monash University,status_change,Active,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT05619263,,Sato Ashida,status_change,Active,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT05619263,,Sato Ashida,primary_completion_date_change,2026-12-31,2026-11-11,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT05619263,,Sato Ashida,completion_date_change,2027-06-30,2026-11-11,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT06292741,,Fondazione Policlinico Universitario Agostino Gemelli IRCCS,primary_completion_date_change,2026-10,2026-12,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT06429124,,"St. Joseph's Hospital and Medical Center, Phoenix",status_change,Recruiting,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT06702124,Rotigotine,I.R.C.C.S. Fondazione Santa Lucia,status_change,Recruiting,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT06706947,,Luo Xinxin,status_change,Recruiting,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT06732128,,Centre for Addiction and Mental Health,status_change,Recruiting,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT06734286,CogMed,"St. Joseph's Hospital and Medical Center, Phoenix",status_change,Recruiting,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07062198,,ScandiBio Therapeutics AB,primary_completion_date_change,2026-09,2027-10,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07062198,,ScandiBio Therapeutics AB,completion_date_change,2026-09,2027-10,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07135245,Metformin combined with other interventions,Rune Skovgaard Rasmussen,enrollment_change,180,200,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07135245,Metformin combined with other interventions,Rune Skovgaard Rasmussen,primary_completion_date_change,2030-09-30,2031-09-30,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07135245,Metformin combined with other interventions,Rune Skovgaard Rasmussen,completion_date_change,2031-09-30,2032-09-30,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07169578,Trontinemab,Hoffmann-La Roche,primary_completion_date_change,2028-02-16,2028-02-14,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07169578,Trontinemab,Hoffmann-La Roche,completion_date_change,2028-02-16,2028-02-14,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07170150,Trontinemab,Hoffmann-La Roche,primary_completion_date_change,2028-02-16,2028-02-14,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07170150,Trontinemab,Hoffmann-La Roche,completion_date_change,2028-02-16,2028-02-14,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07192913,,University of Arizona,primary_completion_date_change,2026-07,2027-07,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07192913,,University of Arizona,completion_date_change,2026-07,2027-07,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07298876,,Chinese University of Hong Kong,status_change,Recruiting,Active,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,trial,NCT07731191,,IRCCS Centro San Giovanni di Dio Fatebenefratelli,status_change,Recruiting,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
+2026-12-01,drug,,Metformin combined with other interventions,Rune Skovgaard Rasmussen,new_drug,,Phase 2,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
