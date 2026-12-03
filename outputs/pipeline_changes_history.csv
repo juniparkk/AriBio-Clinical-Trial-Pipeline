@@ -1,12 +1,4 @@
 detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_type,old_value,new_value,importance,source,needs_review
-2026-11-02,trial,NCT04524338,,Lady Davis Institute,status_change,Recruiting,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-02T225015Z),False
-2026-11-02,trial,NCT05296980,,University of Coimbra,status_change,Recruiting,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-02T225015Z),False
-2026-11-02,trial,NCT05550727,PorchLight,University of Minnesota,primary_completion_date_change,2026-10-30,2027-01-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-02T225015Z),False
-2026-11-02,trial,NCT05550727,PorchLight,University of Minnesota,completion_date_change,2026-10-30,2027-01-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-02T225015Z),False
-2026-11-02,trial,NCT05887674,,Ruijin Hospital,status_change,Recruiting,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-02T225015Z),False
-2026-11-02,trial,NCT06268886,BMS-986446,Bristol-Myers Squibb,primary_completion_date_change,2027-03-18,2026-12-17,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-02T225015Z),False
-2026-11-02,trial,NCT06268886,BMS-986446,Bristol-Myers Squibb,completion_date_change,2027-03-18,2028-04-17,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-02T225015Z),False
-2026-11-02,trial,NCT06608589,CoMPAS+ MNCDs Program - Quality improvement program targeting the care transitions of patients living with a major neurocognitive disorder and their caregivers,Laval University,status_change,Recruiting,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-02T225015Z),False
 2026-11-03,trial,NCT07911826,,New York State Psychiatric Institute,new_trial,,,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),False
 2026-11-03,trial,NCT06843824,,"Institute of Psychology, Chinese Academy of Sciences",trial_disappeared,Completed,,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),True
 2026-11-03,trial,NCT05929924,Extra virgin olive oil,Augusta University,status_change,Active,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),False
@@ -167,7 +159,7 @@ detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_t
 2026-12-01,trial,NCT07298876,,Chinese University of Hong Kong,status_change,Recruiting,Active,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
 2026-12-01,trial,NCT07731191,,IRCCS Centro San Giovanni di Dio Fatebenefratelli,status_change,Recruiting,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
 2026-12-01,drug,,Metformin combined with other interventions,Rune Skovgaard Rasmussen,new_drug,,Phase 2,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-01T044851Z),False
-2026-12-02,trial,NCT07965971,Creatine Monohydrate,Universidad Nacional Autonoma de Mexico,new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-02T123215Z),False
+2026-12-02,trial,NCT07965971,Creatine Monohydrate,Universidad Nacional Autonoma de Mexico,new_trial,,,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-02T123215Z),False
 2026-12-02,trial,NCT03890861,,Pennington Biomedical Research Center,status_change,Recruiting,Unknown,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-02T123215Z),False
 2026-12-02,trial,NCT06211374,,University of Chicago,completion_date_change,2026-05-31,2027-05-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-02T123215Z),False
 2026-12-02,trial,NCT06338904,,University of Santiago de Compostela,status_change,Recruiting,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-02T123215Z),False
@@ -177,3 +169,28 @@ detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_t
 2026-12-02,trial,NCT06544616,JNJ-64042056,"Janssen Pharmaceutica N.V., Belgium",enrollment_change,55,60,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-02T123215Z),False
 2026-12-02,trial,NCT07386808,,National Taiwan University Hospital,primary_completion_date_change,2026-10-31,2027-12-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-02T123215Z),False
 2026-12-02,trial,NCT07386808,,National Taiwan University Hospital,completion_date_change,2026-12-31,2027-12-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-02T123215Z),False
+2026-12-03,trial,NCT07973212,,University of Jaén,new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT03560960,Pramlintide challenge test,Boston University,status_change,Active,Discontinued,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT03560960,Pramlintide challenge test,Boston University,enrollment_change,57,59,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT03560960,Pramlintide challenge test,Boston University,primary_completion_date_change,2026-11,2026-10-23,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT03560960,Pramlintide challenge test,Boston University,completion_date_change,2026-11,2026-10-23,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT04100057,,Stanford University,enrollment_change,150,80,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT04122001,Word List Learning Intervention (WordLLI),Johns Hopkins University,status_change,Active,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT04122001,Word List Learning Intervention (WordLLI),Johns Hopkins University,primary_completion_date_change,2026-11-30,2026-10-21,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT04122001,Word List Learning Intervention (WordLLI),Johns Hopkins University,completion_date_change,2026-11-30,2026-10-21,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT04661280,Donepezil,Assistance Publique - Hôpitaux de Paris,primary_completion_date_change,2026-08,2027-08,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT04661280,Donepezil,Assistance Publique - Hôpitaux de Paris,completion_date_change,2026-08,2027-08,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT05606341,CpG1018,NYU Langone Health,enrollment_change,18,24,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT05606341,CpG1018,NYU Langone Health,primary_completion_date_change,2026-11,2027-11,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT05606341,CpG1018,NYU Langone Health,completion_date_change,2026-11,2027-11,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT06418971,,University of Southern California,status_change,Recruiting,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT06418971,,University of Southern California,primary_completion_date_change,2026-12-15,2026-11-23,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT06418971,,University of Southern California,completion_date_change,2026-12-15,2026-11-23,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT07006155,,Valentina Garibotto,primary_completion_date_change,2026-05-30,2027-12-30,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT07006155,,Valentina Garibotto,completion_date_change,2026-05-30,2027-12-30,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT07479914,,University of Milano Bicocca,status_change,Active,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT07479914,,University of Milano Bicocca,primary_completion_date_change,2026-06-01,2026-11-01,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT07479914,,University of Milano Bicocca,completion_date_change,2026-09-01,2026-11-20,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT07602283,,Yale University,phase_change,NA,Early Phase 1,High,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),True
+2026-12-03,trial,NCT07602283,,Yale University,completion_date_change,2027-02,2027-03-01,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT07889349,SHR 3201,"Beijing Suncadia Pharmaceuticals Co., Ltd",enrollment_change,50,60,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
