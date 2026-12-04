@@ -722,6 +722,7 @@ sabirnetug,Small Molecule,Biologic,Other,Amyloid,nih_reference,low,NIH and exist
 SAGE-718,Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
 Sagramostim,Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
 Saliva samples,Non-Drug/Behavioral,Other,Other,,structured_ct_gov_evidence,medium,modality corrected: 'Non-Drug/Behavioral' -> 'Other',True
+SalivaDx-AD,Device,Other,Amyloid,Amyloid,structured_ct_gov_evidence,medium,modality corrected: 'Device' -> 'Other',True
 Salsalate,Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
 Salvia officinalis (sage),Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
 SAM-315,Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
@@ -817,6 +818,7 @@ tideglusib,Small Molecule,Small Molecule,Tau,Tau,structured_ct_gov_evidence,medi
 Tilavonemab,Biologic,Biologic,Tau,Tau,known_compound_exact_match,high,no change from legacy classification,False
 TML-6,Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
 TPI-287,Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
+Traditional Chinese Medicine Formulation,Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
 Traditional learning process,Device,Other,Other,,structured_ct_gov_evidence,medium,modality corrected: 'Device' -> 'Other',True
 Traditional paper-based consent,Device,Other,Other,,structured_ct_gov_evidence,medium,modality corrected: 'Device' -> 'Other',True
 Training and valuation of the treating personnel,Non-Drug/Behavioral,Other,Other,,structured_ct_gov_evidence,medium,modality corrected: 'Non-Drug/Behavioral' -> 'Other',True
@@ -883,6 +885,7 @@ XBD173,Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no
 Xenon gas inhalation,Small Molecule,Small Molecule,Inflammation,Inflammation,structured_ct_gov_evidence,medium,no change from legacy classification,False
 XPro1595,Small Molecule,Biologic,Inflammation,Inflammation,nih_reference,high,modality corrected: 'Small Molecule' -> 'Biologic',True
 XTR006,Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
+XytriX,Biologic,Biologic,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
 Yizhi Baduanjin (Eight Pieces of Brocades for Mental Health Promotion),Non-Drug/Behavioral,Other,Other,,structured_ct_gov_evidence,medium,modality corrected: 'Non-Drug/Behavioral' -> 'Other',True
 Your World,Non-Drug/Behavioral,Other,Other,,structured_ct_gov_evidence,medium,modality corrected: 'Non-Drug/Behavioral' -> 'Other',True
 Zagotenemab,Biologic,Biologic,Tau,Tau,known_compound_exact_match,high,no change from legacy classification,False

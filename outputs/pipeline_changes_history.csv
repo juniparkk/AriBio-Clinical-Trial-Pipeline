@@ -1,14 +1,4 @@
 detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_type,old_value,new_value,importance,source,needs_review
-2026-11-03,trial,NCT07911826,,New York State Psychiatric Institute,new_trial,,,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),False
-2026-11-03,trial,NCT06843824,,"Institute of Psychology, Chinese Academy of Sciences",trial_disappeared,Completed,,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),True
-2026-11-03,trial,NCT05929924,Extra virgin olive oil,Augusta University,status_change,Active,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),False
-2026-11-03,trial,NCT05929924,Extra virgin olive oil,Augusta University,enrollment_change,40,39,Low,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),False
-2026-11-03,trial,NCT06452407,,McGill University Health Centre/Research Institute of the McGill University Health Centre,primary_completion_date_change,2026-09,2027-07,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),False
-2026-11-03,trial,NCT06452407,,McGill University Health Centre/Research Institute of the McGill University Health Centre,completion_date_change,2026-11,2027-08,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),False
-2026-11-03,trial,NCT07066137,,IRCCS Centro Neurolesi Bonino Pulejo,status_change,Active,Recruiting,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),False
-2026-11-03,trial,NCT07066137,,IRCCS Centro Neurolesi Bonino Pulejo,primary_completion_date_change,2026-05-05,2028-12-06,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),False
-2026-11-03,trial,NCT07066137,,IRCCS Centro Neurolesi Bonino Pulejo,completion_date_change,2026-12-31,2028-12-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),False
-2026-11-03,trial,NCT07692542,,Anhui Medical University,primary_completion_date_change,2026-12,2026-12-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-03T203255Z),False
 2026-11-04,trial,NCT05642429,AV-1959D,Institute for Molecular Medicine,status_change,Active,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-04T205201Z),False
 2026-11-04,trial,NCT05642429,AV-1959D,Institute for Molecular Medicine,enrollment_change,48,36,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-04T205201Z),False
 2026-11-04,trial,NCT05642429,AV-1959D,Institute for Molecular Medicine,primary_completion_date_change,2026-07-20,2025-08-02,Medium,ClinicalTrials.gov API v2 (snapshot 2026-11-04T205201Z),False
@@ -169,7 +159,7 @@ detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_t
 2026-12-02,trial,NCT06544616,JNJ-64042056,"Janssen Pharmaceutica N.V., Belgium",enrollment_change,55,60,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-02T123215Z),False
 2026-12-02,trial,NCT07386808,,National Taiwan University Hospital,primary_completion_date_change,2026-10-31,2027-12-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-02T123215Z),False
 2026-12-02,trial,NCT07386808,,National Taiwan University Hospital,completion_date_change,2026-12-31,2027-12-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-02T123215Z),False
-2026-12-03,trial,NCT07973212,,University of Jaén,new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-03,trial,NCT07973212,,University of Jaén,new_trial,,,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
 2026-12-03,trial,NCT03560960,Pramlintide challenge test,Boston University,status_change,Active,Discontinued,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
 2026-12-03,trial,NCT03560960,Pramlintide challenge test,Boston University,enrollment_change,57,59,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
 2026-12-03,trial,NCT03560960,Pramlintide challenge test,Boston University,primary_completion_date_change,2026-11,2026-10-23,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
@@ -191,6 +181,24 @@ detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_t
 2026-12-03,trial,NCT07479914,,University of Milano Bicocca,status_change,Active,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
 2026-12-03,trial,NCT07479914,,University of Milano Bicocca,primary_completion_date_change,2026-06-01,2026-11-01,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
 2026-12-03,trial,NCT07479914,,University of Milano Bicocca,completion_date_change,2026-09-01,2026-11-20,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
-2026-12-03,trial,NCT07602283,,Yale University,phase_change,NA,Early Phase 1,High,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),True
+2026-12-03,trial,NCT07602283,,Yale University,phase_change,,Early Phase 1,High,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),True
 2026-12-03,trial,NCT07602283,,Yale University,completion_date_change,2027-02,2027-03-01,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
 2026-12-03,trial,NCT07889349,SHR 3201,"Beijing Suncadia Pharmaceuticals Co., Ltd",enrollment_change,50,60,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-03T164255Z),False
+2026-12-04,trial,NCT07975214,,LIFE - Research and Care Institute - Santa Lucia IRCCS,new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT07975253,,Germans Trias i Pujol Hospital,new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT07976423,XytriX,TricelX Inc.,new_trial,,Phase 1/Phase 2,High,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),True
+2026-12-04,trial,NCT07976761,Traditional Chinese Medicine Formulation,"Xuanwu Hospital, Beijing",new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT07977229,SalivaDx-AD,Fondazione Policlinico Universitario Agostino Gemelli IRCCS,new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT06021704,,Massachusetts General Hospital,primary_completion_date_change,2028-09-30,2028-12-30,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT06021704,,Massachusetts General Hospital,completion_date_change,2028-12-31,2029-01-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT06496425,,Emory University,status_change,Recruiting,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT06496425,,Emory University,primary_completion_date_change,2026-10,2026-10-16,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT06496425,,Emory University,completion_date_change,2026-10,2026-10-16,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT06600880,,Grace McIlvain,primary_completion_date_change,2028-07,2028-02,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT06600880,,Grace McIlvain,completion_date_change,2028-12,2028-02,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT06600880,,Grace McIlvain,sponsor_change,Columbia University,Grace McIlvain,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),True
+2026-12-04,trial,NCT06948929,SCV09,Chinese University of Hong Kong,status_change,Recruiting,Active,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT06948929,SCV09,Chinese University of Hong Kong,primary_completion_date_change,2026-05-15,2026-06-23,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,trial,NCT06948929,SCV09,Chinese University of Hong Kong,completion_date_change,2026-12-15,2027-07-02,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,drug,,Traditional Chinese Medicine Formulation,"Xuanwu Hospital, Beijing",new_drug,,,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
+2026-12-04,drug,,XytriX,TricelX Inc.,new_drug,,Phase 1/Phase 2,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
