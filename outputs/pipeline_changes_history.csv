@@ -177,10 +177,12 @@ detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_t
 2026-12-04,trial,NCT06948929,SCV09,Chinese University of Hong Kong,completion_date_change,2026-12-15,2027-07-02,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
 2026-12-04,drug,,Traditional Chinese Medicine Formulation,"Xuanwu Hospital, Beijing",new_drug,,,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
 2026-12-04,drug,,XytriX,TricelX Inc.,new_drug,,Phase 1/Phase 2,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-04T220359Z),False
-2026-12-08,trial,NCT07978152,,Medipol University,new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-08T034017Z),False
+2026-12-08,trial,NCT07978152,,Medipol University,new_trial,,,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-08T034017Z),False
 2026-12-08,trial,NCT03900273,"No Practice Effects (NPE) cognitive battery, and Miami Computerized Functional Assessment Scale (CFAS)",New York State Psychiatric Institute,status_change,Discontinued,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-08T034017Z),False
 2026-12-08,trial,NCT03900273,"No Practice Effects (NPE) cognitive battery, and Miami Computerized Functional Assessment Scale (CFAS)",New York State Psychiatric Institute,enrollment_change,400,362,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-08T034017Z),False
 2026-12-08,trial,NCT03900273,"No Practice Effects (NPE) cognitive battery, and Miami Computerized Functional Assessment Scale (CFAS)",New York State Psychiatric Institute,primary_completion_date_change,2025-08-31,2026-05-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-08T034017Z),False
 2026-12-08,trial,NCT03900273,"No Practice Effects (NPE) cognitive battery, and Miami Computerized Functional Assessment Scale (CFAS)",New York State Psychiatric Institute,completion_date_change,2026-08-31,2026-05-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-08T034017Z),False
 2026-12-08,trial,NCT06934720,,Hong Kong University of Science and Technology,status_change,Recruiting,Active,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-08T034017Z),False
 2026-12-08,trial,NCT07502560,Recombinant zoster vaccine,GlaxoSmithKline,enrollment_change,33609,35000,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-08T034017Z),False
+2026-12-09,trial,NCT06168604,,Weill Medical College of Cornell University,primary_completion_date_change,2027-10-30,2028-07-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-09T005213Z),False
+2026-12-09,trial,NCT06168604,,Weill Medical College of Cornell University,completion_date_change,2027-10-30,2028-07-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-09T005213Z),False
