@@ -1,3 +1,1 @@
 detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_type,old_value,new_value,importance,source,needs_review
-2026-12-09,trial,NCT06168604,,Weill Medical College of Cornell University,primary_completion_date_change,2027-10-30,2028-07-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-09T005213Z),False
-2026-12-09,trial,NCT06168604,,Weill Medical College of Cornell University,completion_date_change,2027-10-30,2028-07-31,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-09T005213Z),False
