@@ -1,9 +1,7 @@
 detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_type,old_value,new_value,importance,source,needs_review
-2026-12-12,trial,NCT04639050,RO7126209,Hoffmann-La Roche,enrollment_change,241,242,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-12T070823Z),False
-2026-12-12,trial,NCT05058040,Sodium Oligomannate,"Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",status_change,Unknown,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-12T070823Z),False
-2026-12-12,trial,NCT05058040,Sodium Oligomannate,"Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",primary_completion_date_change,2025-01,2024-07-09,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-12T070823Z),False
-2026-12-12,trial,NCT05058040,Sodium Oligomannate,"Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",completion_date_change,2025-04,2025-07-03,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-12T070823Z),False
-2026-12-12,trial,NCT05181475,Sodium Oligomannate,"Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",status_change,Unknown,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-12T070823Z),False
-2026-12-12,trial,NCT05181475,Sodium Oligomannate,"Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",primary_completion_date_change,2025-01,2024-12-23,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-12T070823Z),False
-2026-12-12,trial,NCT05181475,Sodium Oligomannate,"Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",completion_date_change,2025-06,2025-07-03,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-12T070823Z),False
-2026-12-12,trial,NCT06745934,,"University of Alabama, Tuscaloosa",status_change,Recruiting,Active,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-12T070823Z),False
+2026-12-15,trial,NCT07992829,,Beijing Tiantan Hospital,new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-15T113342Z),False
+2026-12-15,trial,NCT03393520,AVP-786,"Otsuka Pharmaceutical Development & Commercialization, Inc.",results_posted,NO,YES,High,ClinicalTrials.gov API v2 (snapshot 2026-12-15T113342Z),True
+2026-12-15,trial,NCT05976659,,Hebrew SeniorLife,status_change,Unknown,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-15T113342Z),False
+2026-12-15,trial,NCT05976659,,Hebrew SeniorLife,enrollment_change,20,27,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-15T113342Z),False
+2026-12-15,trial,NCT05976659,,Hebrew SeniorLife,primary_completion_date_change,2025-01-31,2025-09-30,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-15T113342Z),False
+2026-12-15,trial,NCT05976659,,Hebrew SeniorLife,completion_date_change,2025-06-30,2026-11-09,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-15T113342Z),False
