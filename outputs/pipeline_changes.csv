@@ -1,7 +1,17 @@
 detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_type,old_value,new_value,importance,source,needs_review
-2026-12-15,trial,NCT07992829,,Beijing Tiantan Hospital,new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-15T113342Z),False
-2026-12-15,trial,NCT03393520,AVP-786,"Otsuka Pharmaceutical Development & Commercialization, Inc.",results_posted,NO,YES,High,ClinicalTrials.gov API v2 (snapshot 2026-12-15T113342Z),True
-2026-12-15,trial,NCT05976659,,Hebrew SeniorLife,status_change,Unknown,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-15T113342Z),False
-2026-12-15,trial,NCT05976659,,Hebrew SeniorLife,enrollment_change,20,27,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-15T113342Z),False
-2026-12-15,trial,NCT05976659,,Hebrew SeniorLife,primary_completion_date_change,2025-01-31,2025-09-30,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-15T113342Z),False
-2026-12-15,trial,NCT05976659,,Hebrew SeniorLife,completion_date_change,2025-06-30,2026-11-09,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-15T113342Z),False
+2026-12-16,trial,NCT00515333,TRx0014,TauRx Therapeutics Management Ltd.,sponsor_change,TauRx Therapeutics Ltd,TauRx Therapeutics Management Ltd.,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),True
+2026-12-16,trial,NCT00684944,TRx0014,TauRx Therapeutics Management Ltd.,sponsor_change,TauRx Therapeutics Ltd,TauRx Therapeutics Management Ltd.,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),True
+2026-12-16,trial,NCT01253122,TRx0037,TauRx Therapeutics Management Ltd.,sponsor_change,TauRx Therapeutics Ltd,TauRx Therapeutics Management Ltd.,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),True
+2026-12-16,trial,NCT01253499,TRx0037,TauRx Therapeutics Management Ltd.,sponsor_change,TauRx Therapeutics Ltd,TauRx Therapeutics Management Ltd.,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),True
+2026-12-16,trial,NCT01626391,TRx0237,TauRx Therapeutics Management Ltd.,sponsor_change,TauRx Therapeutics Ltd,TauRx Therapeutics Management Ltd.,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),True
+2026-12-16,trial,NCT01689233,TRx0237,TauRx Therapeutics Management Ltd.,sponsor_change,TauRx Therapeutics Ltd,TauRx Therapeutics Management Ltd.,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),True
+2026-12-16,trial,NCT01689246,TRx0237,TauRx Therapeutics Management Ltd.,sponsor_change,TauRx Therapeutics Ltd,TauRx Therapeutics Management Ltd.,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),True
+2026-12-16,trial,NCT02245568,LMTM,TauRx Therapeutics Management Ltd.,sponsor_change,TauRx Therapeutics Ltd,TauRx Therapeutics Management Ltd.,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),True
+2026-12-16,trial,NCT02570997,CT1812,Cognition Therapeutics,completion_date_change,,2016-05,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),False
+2026-12-16,trial,NCT03446001,TRx0237,TauRx Therapeutics Management Ltd.,sponsor_change,TauRx Therapeutics Ltd,TauRx Therapeutics Management Ltd.,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),True
+2026-12-16,trial,NCT04082611,,Saint John's Cancer Institute,enrollment_change,97,102,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),False
+2026-12-16,trial,NCT06245031,,"Cognito Therapeutics, Inc.",status_change,Recruiting,Active,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),False
+2026-12-16,trial,NCT06245031,,"Cognito Therapeutics, Inc.",enrollment_change,402,311,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),False
+2026-12-16,trial,NCT06245031,,"Cognito Therapeutics, Inc.",primary_completion_date_change,2026-12,2027-07,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),False
+2026-12-16,trial,NCT06245031,,"Cognito Therapeutics, Inc.",completion_date_change,2027-03,2027-07,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),False
+2026-12-16,trial,NCT06898424,,"Prof. Lutfu Hanoglu, MD",completion_date_change,2024-10-31,2025-04-15,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-16T070334Z),False
