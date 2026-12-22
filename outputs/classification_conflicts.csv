@@ -86,6 +86,7 @@ AndroGel (Solvay Pharmaceuticals),Small Molecule,Small Molecule,Other,,structure
 "Angiotensin II receptor blocker (ARB, losartan) and calcium channel blocker (CCB, amlodipine)",Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
 anle138b,Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
 anti-Abeta,Small Molecule,Small Molecule,Amyloid,Amyloid,structured_ct_gov_evidence,medium,no change from legacy classification,False
+"Antiseizure drugs (if necessary):lamotrigine, levetiracetam, lacosamide, pregabalin, gabapentin",Device,Small Molecule,Other,,structured_ct_gov_evidence,medium,modality corrected: 'Device' -> 'Small Molecule',True
 APH-1105,Small Molecule,Small Molecule,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
 APNmAb005,Biologic,Biologic,Other,,structured_ct_gov_evidence,medium,no change from legacy classification,False
 Application ARTH-e,Non-Drug/Behavioral,Other,Other,,structured_ct_gov_evidence,medium,modality corrected: 'Non-Drug/Behavioral' -> 'Other',True
