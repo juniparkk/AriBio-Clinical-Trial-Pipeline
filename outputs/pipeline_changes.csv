@@ -1,16 +1,1 @@
 detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_type,old_value,new_value,importance,source,needs_review
-2026-12-22,trial,NCT08008793,"Antiseizure drugs (if necessary):lamotrigine, levetiracetam, lacosamide, pregabalin, gabapentin","University Hospital, Strasbourg, France",new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),False
-2026-12-22,trial,NCT04079803,Simufilam,"Filana Therapeutics, Inc.",sponsor_change,"Cassava Sciences, Inc.","Filana Therapeutics, Inc.",Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),True
-2026-12-22,trial,NCT04388254,Simufilam,"Filana Therapeutics, Inc.",sponsor_change,"Cassava Sciences, Inc.","Filana Therapeutics, Inc.",Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),True
-2026-12-22,trial,NCT04994483,Simufilam,"Filana Therapeutics, Inc.",sponsor_change,"Cassava Sciences, Inc.","Filana Therapeutics, Inc.",Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),True
-2026-12-22,trial,NCT05026177,Simufilam,"Filana Therapeutics, Inc.",sponsor_change,"Cassava Sciences, Inc.","Filana Therapeutics, Inc.",Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),True
-2026-12-22,trial,NCT05352763,simufilam,"Filana Therapeutics, Inc.",sponsor_change,"Cassava Sciences, Inc.","Filana Therapeutics, Inc.",Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),True
-2026-12-22,trial,NCT05575076,Simufilam,"Filana Therapeutics, Inc.",sponsor_change,"Cassava Sciences, Inc.","Filana Therapeutics, Inc.",Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),True
-2026-12-22,trial,NCT06809725,SPARK Cognitive Status Indicator (software support data collected via EEG),Spark Neuro Inc.,status_change,Recruiting,Discontinued,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),False
-2026-12-22,trial,NCT06809725,SPARK Cognitive Status Indicator (software support data collected via EEG),Spark Neuro Inc.,enrollment_change,600,13,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),False
-2026-12-22,trial,NCT06809725,SPARK Cognitive Status Indicator (software support data collected via EEG),Spark Neuro Inc.,primary_completion_date_change,2026-04-01,2025-12-01,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),False
-2026-12-22,trial,NCT06809725,SPARK Cognitive Status Indicator (software support data collected via EEG),Spark Neuro Inc.,completion_date_change,2026-06-01,2026-01-06,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),False
-2026-12-22,trial,NCT06809725,SPARK Cognitive Status Indicator (software support data collected via EEG),Spark Neuro Inc.,results_posted,NO,YES,High,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),True
-2026-12-22,trial,NCT07558785,,Faculty Hospital Kralovske Vinohrady,status_change,Recruiting,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),False
-2026-12-22,trial,NCT07636811,Mivelsiran,Alnylam Pharmaceuticals,completion_date_change,2031-07-30,2031-07-23,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),False
-2026-12-22,drug,,"Antiseizure drugs (if necessary):lamotrigine, levetiracetam, lacosamide, pregabalin, gabapentin","University Hospital, Strasbourg, France",new_drug,,,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),False

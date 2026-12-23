@@ -209,7 +209,7 @@ detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_t
 2026-12-21,trial,NCT05205980,,Georgia State University,completion_date_change,2026-10-30,2027-10-30,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-21T220917Z),False
 2026-12-21,trial,NCT07166744,,"University Hospital, Strasbourg, France",primary_completion_date_change,2032-01-01,2033-12-03,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-21T220917Z),False
 2026-12-21,trial,NCT07166744,,"University Hospital, Strasbourg, France",completion_date_change,2032-01-01,2033-12-03,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-21T220917Z),False
-2026-12-22,trial,NCT08008793,"Antiseizure drugs (if necessary):lamotrigine, levetiracetam, lacosamide, pregabalin, gabapentin","University Hospital, Strasbourg, France",new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),False
+2026-12-22,trial,NCT08008793,"Antiseizure drugs (if necessary):lamotrigine, levetiracetam, lacosamide, pregabalin, gabapentin","University Hospital, Strasbourg, France",new_trial,,,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),False
 2026-12-22,trial,NCT04079803,Simufilam,"Filana Therapeutics, Inc.",sponsor_change,"Cassava Sciences, Inc.","Filana Therapeutics, Inc.",Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),True
 2026-12-22,trial,NCT04388254,Simufilam,"Filana Therapeutics, Inc.",sponsor_change,"Cassava Sciences, Inc.","Filana Therapeutics, Inc.",Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),True
 2026-12-22,trial,NCT04994483,Simufilam,"Filana Therapeutics, Inc.",sponsor_change,"Cassava Sciences, Inc.","Filana Therapeutics, Inc.",Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-22T202853Z),True
