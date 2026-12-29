@@ -1,10 +1,5 @@
 detected_date,entity_type,nct_id,canonical_drug_name,sponsor_or_company,change_type,old_value,new_value,importance,source,needs_review
-2026-12-28,trial,NCT08009378,,Beijing Tsinghua Chang Gung Hospital,new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-28T235244Z),False
-2026-12-28,trial,NCT08012004,,Karadeniz Technical University,new_trial,,NA,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-28T235244Z),False
-2026-12-28,trial,NCT08013733,,National Taiwan University Hospital,new_trial,,Phase 2,High,ClinicalTrials.gov API v2 (snapshot 2026-12-28T235244Z),True
-2026-12-28,trial,NCT04032626,Lenalidomide,"St. Joseph's Hospital and Medical Center, Phoenix",results_posted,NO,YES,High,ClinicalTrials.gov API v2 (snapshot 2026-12-28T235244Z),True
-2026-12-28,trial,NCT05846984,,Case Western Reserve University,status_change,Active,Completed,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-28T235244Z),False
-2026-12-28,trial,NCT05846984,,Case Western Reserve University,primary_completion_date_change,2026-12-20,2026-12-17,Low,ClinicalTrials.gov API v2 (snapshot 2026-12-28T235244Z),False
-2026-12-28,trial,NCT05846984,,Case Western Reserve University,completion_date_change,2027-04-30,2026-12-17,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-28T235244Z),False
-2026-12-28,trial,NCT07033494,MK-2214,Merck Sharp & Dohme LLC,status_change,Recruiting,Active,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-28T235244Z),False
-2026-12-28,trial,NCT07252310,beta blockers,Weill Medical College of Cornell University,status_change,Recruiting,Active,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-28T235244Z),False
+2026-12-29,trial,NCT05336695,,Massachusetts General Hospital,primary_completion_date_change,2026-09-28,2027-09-28,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-29T212432Z),False
+2026-12-29,trial,NCT05336695,,Massachusetts General Hospital,completion_date_change,2026-09-28,2027-09-28,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-29T212432Z),False
+2026-12-29,trial,NCT06417086,Acupuncture,ZhanYJ,primary_completion_date_change,2026-11-30,2027-11-30,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-29T212432Z),False
+2026-12-29,trial,NCT06417086,Acupuncture,ZhanYJ,completion_date_change,2026-11-30,2027-11-30,Medium,ClinicalTrials.gov API v2 (snapshot 2026-12-29T212432Z),False
